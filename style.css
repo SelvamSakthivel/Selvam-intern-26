@@ -1,0 +1,109 @@
+/* Day 11 Learning concept */
+body{
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: medium;
+    font-style: italic;
+    font-display: auto;
+    line-height: 1.6;
+
+}
+h1{
+    color: white;
+    background-color: black;
+    margin: 10px;
+    padding: 20px;
+    bottom: 10px 1 px solid;
+    border-radius: 5px;
+}
+image{
+    background-image: url();
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.mostuse{
+  width: 100px;
+  height: 200px;
+}
+/* default display is block */
+.display{
+    display: flex;           
+    display: block;
+    display: inline;
+    display: inline-block;
+    display: inline-flex;
+    display: inline-table;
+}
+
+/* text you have create like animated level and user friendly */
+.word{
+    text-align: center;
+    text-decoration: none;
+    text-transform: capitalize;
+    text-transform: lowercase;
+    text-transform: uppercase;
+    text-transform: none;
+    transform: scale();
+    translate: calc();
+}
+.fontsize{
+    font-size: 1.2rem;
+    font-family: sans-serif;
+    /* Task 4: Paragraph styling */
+p {
+    /* Add margin-bottom */
+    margin-bottom: 1rem;
+}
+
+.lead {
+    /* Larger font-size */
+    font-size: larger;
+    font-size: 1.25rem;
+    /* Lighter font-weight */
+    font-weight: 300;
+}
+}
+
+/* lear letter spacing and how to inline-block display */
+/* Task 6: Inline-block navigation */
+.nav {
+    /* Center text */
+    text-align: center;
+    /* Add padding */
+    padding: 15px;
+}
+
+.nav-item {
+    /* Display inline-block */
+    display: inline-block;
+    /* Add horizontal padding */
+    padding: 15px;
+    /* Uppercase text */
+    text-transform: uppercase;
+    /* Letter spacing */
+    letter-spacing: 1px;
+}
+/* hidden text and button */
+.hidden{
+    display: none;
+    visibility: none;
+}
+
+/* day 14 */
+
+/* Q2: Navigation bar layout */
+.navbar {
+    /* Enable flexbox */
+    display: flex;
+    
+    /* Logo left, links right */
+    justify-content: space-between;
+    
+    /* Vertically center items */
+    text-align: center;
+    
+    /* Padding */
+    padding: 15px 20px;
+    
+}
